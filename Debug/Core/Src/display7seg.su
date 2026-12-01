@@ -1,0 +1,3 @@
+display7seg.c:21:6:display7SEG	24	static
+display7seg.c:27:6:display7SEGError	24	static
+display7seg.c:33:6:enableSEGs	24	static

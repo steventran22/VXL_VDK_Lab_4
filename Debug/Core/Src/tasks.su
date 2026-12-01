@@ -1,0 +1,7 @@
+tasks.c:5:6:task_7seg	8	static
+tasks.c:22:6:task_incre_num	4	static
+tasks.c:26:6:task1	8	static
+tasks.c:30:6:task2	8	static
+tasks.c:34:6:task3	8	static
+tasks.c:38:6:task4	8	static
+tasks.c:42:6:task5	8	static
